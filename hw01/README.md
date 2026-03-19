@@ -6,8 +6,19 @@ token usage, latency, and paid-tier cost equivalents.
 ## How to run
 
 ```bash
-pip install google-genai python-dotenv
+# 1. Create and activate a virtual environment
+python -m venv .venv
+source .venv/Scripts/activate   # Windows
+# source .venv/bin/activate     # Mac/Linux
 
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Add your API key
+cp .env.example .env
+# then edit .env and set GEMINI_API_KEY=your-key-here
+
+# 4. Run
 python main.py
 ```
 
